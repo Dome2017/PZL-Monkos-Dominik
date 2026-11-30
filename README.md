@@ -17,3 +17,8 @@ Dominik Monkos
 
 ## Status
 Projekt znajduje się na etapie przygotowania środowiska.
+
+### Kroki przygotowania środowiska
+1. Sklonuj repozytorium za pomocą polecenia `git clone`.
+2. Upewnij się, że masz zainstalowane środowisko .NET SDK (`dotnet --version`).
+3. Uruchom projekt poleceniem `dotnet run --project src`.
