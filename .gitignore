@@ -7,3 +7,5 @@
 *.suo
 .env
 secrets.json
+*.log
+*.tmp
